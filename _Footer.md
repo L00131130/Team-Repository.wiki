@@ -1,1 +1,1 @@
-footer test
+If you have any issues with your code or questions about the project you can publish them here in your teams wiki
